@@ -55,12 +55,6 @@ npm run lint
 npm run build
 ```
 
-## API
-
-`GET /api/issues` accepts `repo` (optional `owner/repo`), `language` (one of the languages in `src/lib/issues.ts`, or `All`), `age` (`7`, `30`, or `90`), `comments` (0–100), `excludePR` and `unassigned` (`true` or `false`), and `page` (1–50). Defaults match the UI. Results are sorted newest first and include the generated GitHub query and pagination metadata.
-
-GitHub limits searches to the first 1,000 results. Repository language may be unavailable if its metadata request fails. Search results can be incomplete when GitHub reports a timeout.
-
 ## License
 
 Distributed under the [MIT License](LICENSE).
